@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>App Weather</title>
+    <!-- File Css -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <div class="card">
+        <div class="header_card">
+          <input
+            type="text"
+            class="search"
+            spellcheck="false"
+            placeholder="Enter city name"
+          />
+          <i id="search" class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="body_card">
+          <div class="image">
+            <img
+              src="./Images/Sunny free icons designed by Freepik-Photoroom.png"
+              alt="Weather status"
+              loading="lazy"
+            />
+          </div>
+          <p class="Grade_Weather">-</p>
+          <p class="country">-</p>
+        </div>
+        <div class="footer_card">
+          <div class="humidity">
+            <div class="image">
+              <img
+                src="./Images/humidity-Photoroom.png"
+                alt="humidity"
+                loading="lazy"
+              />
+              <span class="Grad_humidity">-</span>
+            </div>
+            <p>Humidity</p>
+          </div>
+          <div class="wind">
+            <div class="image">
+              <img
+                src="./Images/wind_speed- iStock-Photoroom.png"
+                alt="wind_speed_img"
+                loading="lazy"
+              />
+              <span class="Grad_wind">-</span>
+            </div>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

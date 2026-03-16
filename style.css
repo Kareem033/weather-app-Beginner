@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+body {
+  background-color: rgb(54, 53, 53);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100dvh;
+  user-select: none;
+}
+
+img {
+  width: 150px;
+}
+.card {
+  background-color: red;
+  width: 100%;
+  max-width: 470px;
+  background: linear-gradient(135deg, #00feba, #5b548a);
+  text-align: center;
+  padding: 40px 35px;
+  border-radius: 20px;
+}
+.header_card {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.search {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: #ebfffc;
+  color: #555;
+  padding: 10px 25px;
+  height: 60px;
+  border-radius: 30px;
+  margin-right: 16px;
+  font-size: 18px;
+}
+.header_card i {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ebfffc;
+  padding: 30px;
+  border-radius: 50%;
+  height: 60px;
+  color: #575454dd;
+  cursor: pointer;
+}
+
+.body_card {
+  margin-top: 3rem;
+}
+.body_card .Grade_Weather {
+  color: #ebfffc;
+  font-size: 2.5rem;
+  margin-top: 1rem;
+}
+.body_card .country {
+  color: #ebfffc;
+  font-size: 2.5rem;
+}
+
+.footer_card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+}
+
+.footer_card img {
+  width: 50px;
+}
+
+.footer_card .image {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer_card p,
+.footer_card span {
+  color: #ebfffc;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 100dvw;
+    height: 100dvh;
+    border-radius: 0px;
+  }
+}
