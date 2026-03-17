@@ -11,6 +11,7 @@ body {
   align-items: center;
   justify-content: center;
   height: 100dvh;
+  width: 100vw;
   user-select: none;
 }
 
@@ -95,8 +96,13 @@ img {
 
 @media (max-width: 480px) {
   .card {
-    width: 100dvw;
+    width: 100vw;
+    height: 100vh;
     height: 100dvh;
     border-radius: 0px;
+    padding: 40px 20px;
+  }
+  .search {
+    padding: 10px 20px;
   }
 }
