@@ -96,6 +96,10 @@ img {
 
 @media (max-width: 480px) {
   .card {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
     width: 100vw;
     height: 100vh;
     border-radius: 0px;
