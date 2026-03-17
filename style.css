@@ -30,6 +30,7 @@ img {
 .header_card {
   width: 100%;
   display: flex;
+  gap: 10px;
   align-items: center;
   justify-content: space-between;
 }
@@ -43,7 +44,6 @@ img {
   padding: 10px 25px;
   height: 60px;
   border-radius: 30px;
-  margin-right: 16px;
   font-size: 18px;
 }
 .header_card i {
@@ -98,11 +98,15 @@ img {
   .card {
     width: 100vw;
     height: 100vh;
-    height: 100dvh;
     border-radius: 0px;
     padding: 40px 20px;
   }
   .search {
-    padding: 10px 20px;
+    padding: 10px 15px;
+    height: 40px;
+  }
+  .header_card i {
+    padding: 20px;
+    height: 40px;
   }
 }
